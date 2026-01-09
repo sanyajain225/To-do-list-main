@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TO - DO LIST</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+    <span id="logoutBtn">Logout</span>
+</div>
+
+<div class="container">
+
+    <div class="stats-container">
+        <div class="details">
+            <h1>To-do List</h1>
+            <p>Keep it up !</p>
+
+            <div id="progressBar">
+                <div id="progress"></div>
+            </div>
+
+            <div id="numbers">0 / 0</div>
+        </div>
+    </div>
+
+    <form id="taskForm">
+        <input type="text" id="taskInput" placeholder="Write your task">
+        <button type="submit">+</button>
+    </form>
+
+    <ul class="task-list"></ul>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
